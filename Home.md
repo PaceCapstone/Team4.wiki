@@ -20,8 +20,8 @@ bp26631n@pace.edu
 
 Gurvir Singh 
 gs93842n@pace.edu
-### ***
-###      
+***
+ 
 ### App Description 
 
 ### ***
