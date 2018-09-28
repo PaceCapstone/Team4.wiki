@@ -1,7 +1,7 @@
-### **CHATBOT APPLICATION**
-***
+**### **CHATBOT APPLICATION****
+*******
 
-## TEAM
+**## TEAM**
 
 ***
 Emanuele Guarascio 
@@ -63,4 +63,4 @@ gs93842n@pace.edu
 ***
 
 
-### TOOLS
+## TOOLS
