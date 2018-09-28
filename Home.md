@@ -52,7 +52,7 @@ gs93842n@pace.edu
 ## **DEMONSTRATION**
 ***
 
-## **PRESENTATION **
+## **PRESENTATION**
 ***
 
 ## **POSTER**
