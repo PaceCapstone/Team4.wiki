@@ -1,8 +1,9 @@
 ### **CHATBOT APPLICATION**
 ***
 
-### Team
+### TEAM
 
+***
 Emanuele Guarascio 
 eg49114p@pace.edu
 
