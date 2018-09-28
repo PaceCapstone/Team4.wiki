@@ -1,6 +1,5 @@
 CHATBOT APPLICATION
-
-### ***
+***
 
 ### Team
 
