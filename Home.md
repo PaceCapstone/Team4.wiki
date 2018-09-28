@@ -22,7 +22,7 @@ Gurvir Singh
 gs93842n@pace.edu
 
 
-## **APP DESCRIPTION **
+## **APP DESCRIPTION**
 ***
 
 ## **IDEA PROPOSAL**
