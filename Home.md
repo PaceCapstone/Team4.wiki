@@ -1,8 +1,7 @@
-**### **CHATBOT APPLICATION****
-*******
+### **CHATBOT APPLICATION**
+***
 
-**## TEAM**
-
+## **TEAM**
 ***
 Emanuele Guarascio 
 eg49114p@pace.edu
@@ -23,44 +22,44 @@ Gurvir Singh
 gs93842n@pace.edu
 
 
-## APP DESCRIPTION 
+## **APP DESCRIPTION **
 ***
 
-## IDEA PROPOSAL
+## **IDEA PROPOSAL**
 ***
 
-## CALENDAR
+## **CALENDAR**
 ***
 
-## PRODUCT BACKLOG
+## **PRODUCT BACKLOG**
 ***
 
-## ARCHITECTURE AND DESIGN
+## **ARCHITECTURE AND DESIGN**
 ***
 
-## Sprint 1 / 2 / 3
+## **Sprint 1 / 2 / 3**
 ***
 
-## DEMO & RETROSPECTIVES
+## **DEMO & RETROSPECTIVES**
 ***
 
-## CODE
+## **CODE**
 ***
 
-## Process description
+## **PROCESS DESCRIPTION**
 ***
 
-## DEMONSTRATION
+## **DEMONSTRATION**
 ***
 
-## PRESENTATION 
+## **PRESENTATION **
 ***
 
-## POSTER
+## **POSTER**
 ***
 
-## COMMUNICATIONS
+## **COMMUNICATIONS**
 ***
 
 
-## TOOLS
+## **TOOLS**
