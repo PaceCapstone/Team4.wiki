@@ -23,6 +23,9 @@ gs93842n@pace.edu
 
 
 ## **APP DESCRIPTION**
+
+The Chatbot Model will cater to specific enterprise and industry requirements to improve or completely replace aspects of human resource and website performance. The Chatbot Model will address the disadvantages associated with human resources and particular website services within enterprise and industry. 
+
 ***
 
 ## **IDEA PROPOSAL**
