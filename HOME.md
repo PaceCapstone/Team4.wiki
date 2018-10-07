@@ -66,3 +66,5 @@ The Chatbot Model will cater to specific enterprise and industry requirements to
 
 
 ## **TOOLS**
+* Git/Github
+* Slack
