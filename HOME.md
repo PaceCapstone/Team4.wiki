@@ -9,13 +9,13 @@ Emanuele Guarascio, Co-Scrum Master
 Keith Inacio, Co-Scrum Master
 (ki34410n@pace.edu)
 
-Mithil Oswal, Co-Product Developer
+Mithil Oswal, Development Team
 (mo69985n@pace.edu)
 
 Guarav Pandey, Co-Product Owner
 gpandey@pace.edu
 
-Bhavik Patel, Co-Producer Developer
+Bhavik Patel, Development Team
 (bp26631n@pace.edu)
 
 Gurvir Singh, Co-Product Owner
