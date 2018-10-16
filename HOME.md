@@ -6,7 +6,7 @@
 Emanuele Guarascio, Co-Scrum Master
 (eg49114p@pace.edu)
 
-Keith Inacio, Co-Scum Master
+Keith Inacio, Co-Scrum Master
 (ki34410n@pace.edu)
 
 Mithil Oswal, Co-Product Developer
