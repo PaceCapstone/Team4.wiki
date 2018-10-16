@@ -3,22 +3,22 @@
 
 ## **TEAM**
 ***
-Emanuele Guarascio 
+Emanuele Guarascio, Co-Scrum Master
 eg49114p@pace.edu
 
-Keith Inacio
+Keith Inacio, Co-Scum Master
 ki34410n@pace.edu
 
-Mithil Oswal 
+Mithil Oswal, Co-Product Developer
 mo69985n@pace.edu
 
-Guarav Pandey 
+Guarav Pandey, Co-Product Owner
 gpandey@pace.edu
 
-Bhavik Patel 
+Bhavik Patel, Co-Producer Developer
 bp26631n@pace.edu
 
-Gurvir Singh 
+Gurvir Singh, Co-Product Owner
 gs93842n@pace.edu
 
 
