@@ -73,5 +73,11 @@ https://www.investopedia.com/terms/c/chatbot.asp
 
 
 ## **TOOLS**
+* Python Programming Language
+* Tensorflow Library
+* Anaconda Navigator
+* Jupyter Notebook
+* Spyder Development Environment
 * Git/Github
 * Slack
+
