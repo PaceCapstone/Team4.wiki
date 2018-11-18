@@ -48,6 +48,8 @@ https://www.investopedia.com/terms/c/chatbot.asp
 ***
 
 ## **Sprint 1 / 2 / 3**
+
+![](https://www.dropbox.com/s/phju1gey15mz66r/Sprint%203.png?dl=0)
 ***
 
 ## **DEMO & RETROSPECTIVES**
