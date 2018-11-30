@@ -49,6 +49,8 @@ https://www.investopedia.com/terms/c/chatbot.asp
 
 ## **Sprint 1 / 2 / 3**
 
+[Sprint 3](https://docs.google.com/document/d/1eRztteMRHhI5t-lQzdNbBwyRbJmI9Fouzx3mn9LHJTM/edit?usp=sharing)
+
 ***
 
 ## **DEMO & RETROSPECTIVES**
