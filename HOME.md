@@ -77,7 +77,8 @@ https://www.investopedia.com/terms/c/chatbot.asp
 
 ## **COMMUNICATIONS**
 ***
-
+* Slack Messenger Application
+* Weekly Sunday Meetings
 
 ## **TOOLS**
 * Python Programming Language
@@ -86,5 +87,5 @@ https://www.investopedia.com/terms/c/chatbot.asp
 * Jupyter Notebook
 * Spyder Development Environment
 * Git/Github
-* Slack
+* Floydhub
 
