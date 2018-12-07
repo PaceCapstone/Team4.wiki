@@ -49,11 +49,11 @@ https://www.investopedia.com/terms/c/chatbot.asp
 
 ## **Sprint 1 / 2 / 3**
 
-[Sprint 1](https://docs.google.com/document/d/18Pj8Cz71sMkHyYpddq-2N1fdra6mG1fsT7eGDdFUZb4/edit?usp=sharing)
+[Sprint 1 Log](https://docs.google.com/document/d/18Pj8Cz71sMkHyYpddq-2N1fdra6mG1fsT7eGDdFUZb4/edit?usp=sharing)
 
-[Sprint 2](https://docs.google.com/document/d/1eRztteMRHhI5t-lQzdNbBwyRbJmI9Fouzx3mn9LHJTM/edit?usp=sharing)
+[Sprint 2 Log](https://docs.google.com/document/d/1eRztteMRHhI5t-lQzdNbBwyRbJmI9Fouzx3mn9LHJTM/edit?usp=sharing)
 
-[Sprint 3](https://docs.google.com/document/d/1ZHkl3XaxaXKp-tmCJwWxr66GSD9dhGXpeLYhDRQzSqo/edit?usp=sharing)
+[Sprint 3 Log](https://docs.google.com/document/d/1ZHkl3XaxaXKp-tmCJwWxr66GSD9dhGXpeLYhDRQzSqo/edit?usp=sharing)
 
 ***
 
@@ -70,6 +70,13 @@ https://www.investopedia.com/terms/c/chatbot.asp
 ***
 
 ## **PRESENTATION**
+
+[Deliverable 1] (https://docs.google.com/presentation/d/1u38v8TLLCqLkzEsOrotDS0r6SsxBTZxOoodftM49Rjg/edit#slide=id.p1)
+
+[Deliverable 2] (https://docs.google.com/presentation/d/1zp064kPNTbDYBfWxRYDPxDDTcZDB6GsmQ0sxeCzabdY/edit?usp=sharing)
+
+
+
 ***
 
 ## **POSTER**
