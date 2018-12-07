@@ -71,9 +71,9 @@ https://www.investopedia.com/terms/c/chatbot.asp
 
 ## **PRESENTATION**
 
-[Deliverable 1] (https://docs.google.com/presentation/d/1u38v8TLLCqLkzEsOrotDS0r6SsxBTZxOoodftM49Rjg/edit#slide=id.p1)
+[Deliverable 1](https://docs.google.com/presentation/d/1u38v8TLLCqLkzEsOrotDS0r6SsxBTZxOoodftM49Rjg/edit#slide=id.p1)
 
-[Deliverable 2] (https://docs.google.com/presentation/d/1zp064kPNTbDYBfWxRYDPxDDTcZDB6GsmQ0sxeCzabdY/edit?usp=sharing)
+[Deliverable 2](https://docs.google.com/presentation/d/1zp064kPNTbDYBfWxRYDPxDDTcZDB6GsmQ0sxeCzabdY/edit?usp=sharing)
 
 
 
