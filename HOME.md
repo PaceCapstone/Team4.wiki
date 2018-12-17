@@ -38,6 +38,7 @@ https://www.investopedia.com/terms/c/chatbot.asp
 ***
 
 ## **IDEA PROPOSAL**
+[Idea Proposal](https://drive.google.com/file/d/1SXdXYA7KQWyeCTCro5OeEaFeA_82_Nxx/view?usp=sharing)
 ***
 
 ## **CALENDAR**
