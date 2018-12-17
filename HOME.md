@@ -59,6 +59,7 @@ https://www.investopedia.com/terms/c/chatbot.asp
 
 [Sprint 3 Log](https://docs.google.com/document/d/1ZHkl3XaxaXKp-tmCJwWxr66GSD9dhGXpeLYhDRQzSqo/edit?usp=sharing)
 
+[Sprint 4 Log] (https://drive.google.com/file/d/1T9tNwctjGnYhtOEJIWFmZjqLNaCJqSkb/view?usp=sharing)
 ***
 
 ## **DEMO & RETROSPECTIVES**
@@ -97,4 +98,3 @@ https://www.investopedia.com/terms/c/chatbot.asp
 * Spyder Development Environment
 * Git/Github
 * Floydhub
-
