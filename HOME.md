@@ -81,6 +81,8 @@ https://www.investopedia.com/terms/c/chatbot.asp
 
 [Deliverable 2](https://docs.google.com/presentation/d/1u38v8TLLCqLkzEsOrotDS0r6SsxBTZxOoodftM49Rjg/edit#slide=id.p1)
 
+[Deliverable 4](https://drive.google.com/file/d/1rD8aHwQnnSyx0ujjGiUwqN3Ot39HYjvU/view?usp=sharing)
+
 ***
 
 ## **POSTER**
