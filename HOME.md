@@ -42,6 +42,7 @@ https://www.investopedia.com/terms/c/chatbot.asp
 ***
 
 ## **CALENDAR**
+[Calendar](https://docs.google.com/spreadsheets/d/197kT3Kj4iyHPOZyEoqv1yAR_Rhyu_1SJtS7NJxdyB5E/edit#gid=1824077060)
 ***
 
 ## **PRODUCT BACKLOG**
