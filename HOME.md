@@ -45,6 +45,7 @@ https://www.investopedia.com/terms/c/chatbot.asp
 ***
 
 ## **PRODUCT BACKLOG**
+[Product Backlog](https://docs.google.com/document/d/1x1MgEzerBG6X6n5-VG-aASBy7JSZ5RFmiIBHJPD-7-U/edit)
 ***
 
 ## **ARCHITECTURE AND DESIGN**
