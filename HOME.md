@@ -5,7 +5,7 @@
 
 ## **TEAM**
 
-![](https://drive.google.com/file/d/1swyI63SFtx1zlpqoxkxQHZR6qIVPeRws/view?usp=sharing)
+![Photo](https://drive.google.com/file/d/1swyI63SFtx1zlpqoxkxQHZR6qIVPeRws/view?usp=sharing)
 
 Emanuele Guarascio, Product Owner
 (eg49114p@pace.edu)
