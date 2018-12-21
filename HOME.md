@@ -6,7 +6,7 @@
 ## **TEAM**
 
 ![](https://drive.google.com/file/d/1swyI63SFtx1zlpqoxkxQHZR6qIVPeRws/view?usp=sharing)
-***
+
 Emanuele Guarascio, Product Owner
 (eg49114p@pace.edu)
 
@@ -25,6 +25,7 @@ Bhavik Patel, Development Team
 Gurvir Singh, Development Team
 (gs93842n@pace.edu)
 
+***
 
 ## **APP DESCRIPTION**
 
