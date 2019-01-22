@@ -6,6 +6,7 @@
 ## **TEAM 4**
 ![photo](https://user-images.githubusercontent.com/39241191/51548886-3f90ce80-1e37-11e9-86cb-3ba41bb5863c.jpg)
 
+Starting from the Left:
 
 Emanuele Guarascio, Product Owner
 (eg49114p@pace.edu)
@@ -16,14 +17,16 @@ Keith Inacio, Scrum Master
 Mithil Oswal, Development Team
 (mo69985n@pace.edu)
 
+Professor Henry Wong, Pace University 
+
 Guarav Pandey, Development Team
 gpandey@pace.edu
 
-Bhavik Patel, Development Team
-(bp26631n@pace.edu)
-
 Gurvir Singh, Development Team
 (gs93842n@pace.edu)
+
+Bhavik Patel, Development Team
+(bp26631n@pace.edu)
 
 ***
 
