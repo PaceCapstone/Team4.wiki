@@ -4,7 +4,8 @@
 ***
 
 ## **TEAM**
-![](https://docs.google.com/document/d/1IEGVEqtLiliT271tyVy9FA9ZzvN70OyyaxcuHmkZfQU/edit?usp=sharing)
+![photo](https://user-images.githubusercontent.com/39241191/51548886-3f90ce80-1e37-11e9-86cb-3ba41bb5863c.jpg)
+
 
 Emanuele Guarascio, Product Owner
 (eg49114p@pace.edu)
