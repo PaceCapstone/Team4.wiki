@@ -3,7 +3,7 @@
 ## **TRAVEL INDUSTRY CHATBOT APPLICATION**
 ***
 
-## **TEAM**
+## **TEAM 4**
 ![photo](https://user-images.githubusercontent.com/39241191/51548886-3f90ce80-1e37-11e9-86cb-3ba41bb5863c.jpg)
 
 
