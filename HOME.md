@@ -1,5 +1,3 @@
-![](https://www.google.com/search?q=jira+github+image&client=firefox-b-1&source=lnms&tbm=isch&sa=X&ved=0ahUKEwiQ08v9797eAhWBT98KHd1PAo4Q_AUIDygC&biw=1680&bih=874#imgrc=rPdBYo_KklHxDM:)
-
 ## **TRAVEL INDUSTRY CHATBOT APPLICATION**
 ***
 
