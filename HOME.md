@@ -18,7 +18,7 @@ Mithil Oswal, Development Team
 Professor Henry Wong, Pace University 
 
 Guarav Pandey, Development Team
-gpandey@pace.edu
+(gpandey@pace.edu)
 
 Gurvir Singh, Development Team
 (gs93842n@pace.edu)
