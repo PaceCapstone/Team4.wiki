@@ -113,10 +113,10 @@ Semester 2:
 * Weekly Sunday Meetings
 
 ## **TOOLS**
-* Python Programming Language
+* Python, HTML, CSS, and Javascript Languages
+* Google Colaboratory 
 * Tensorflow Library
 * Anaconda Navigator
 * Jupyter Notebook
 * Spyder Development Environment
 * Git/Github
-* Floydhub
