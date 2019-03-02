@@ -81,6 +81,8 @@ https://www.investopedia.com/terms/c/chatbot.asp
 
 ## **PRESENTATION**
 
+Semester 1: 
+
 [Deliverable 1](https://docs.google.com/presentation/d/1zp064kPNTbDYBfWxRYDPxDDTcZDB6GsmQ0sxeCzabdY/edit?usp=sharing)
 
 [Deliverable 2](https://docs.google.com/presentation/d/1u38v8TLLCqLkzEsOrotDS0r6SsxBTZxOoodftM49Rjg/edit#slide=id.p1)
@@ -89,7 +91,9 @@ https://www.investopedia.com/terms/c/chatbot.asp
 
 [Deliverable 4](https://drive.google.com/file/d/1rD8aHwQnnSyx0ujjGiUwqN3Ot39HYjvU/view?usp=sharing)
 
-[Deliverable 5] (https://drive.google.com/open?id=1tuKOlmcKOIPSlb1A_q0NFNhN354Tu69U)
+Semester 2: 
+
+[Deliverable 5](https://drive.google.com/open?id=1tuKOlmcKOIPSlb1A_q0NFNhN354Tu69U)
 
 ***
 
