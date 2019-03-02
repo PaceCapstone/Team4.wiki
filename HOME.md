@@ -70,7 +70,7 @@ https://www.investopedia.com/terms/c/chatbot.asp
 
 Semester 2: 
 
-[Spring 1 Log](https://drive.google.com/open?id=1fgbo0Fj5WRyP9Culpm6D65oImjwJL-xq)
+[Spring 1 Log](https://drive.google.com/open?id=1KcAdfWpHwnR92i8xpvUkPyQ8Wl8Q3z7C)
 
 ***
 
