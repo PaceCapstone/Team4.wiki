@@ -54,6 +54,8 @@ https://www.investopedia.com/terms/c/chatbot.asp
 ***
 
 ## **ARCHITECTURE AND DESIGN**
+
+[Long Short-Term Memory Network Architecture](https://github.com/PaceCapstone/Team4/files/2922484/LSTM.pdf)
 ***
 
 ## **Sprint 1 / 2 / 3**
