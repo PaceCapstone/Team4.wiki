@@ -55,6 +55,10 @@ https://www.investopedia.com/terms/c/chatbot.asp
 
 ## **ARCHITECTURE AND DESIGN**
 
+![Encoder-Decoder Design](https://user-images.githubusercontent.com/39241191/53687418-6b3e8880-3d02-11e9-8d2f-52da82a1daf3.jpeg)
+
+
+
 ![Long Short-Term Memory Network Architecture](https://user-images.githubusercontent.com/39241191/53687382-fb300280-3d01-11e9-988c-dd5b5d8801f3.jpeg)
 
 ***
