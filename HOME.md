@@ -58,6 +58,8 @@ https://www.investopedia.com/terms/c/chatbot.asp
 
 ## **Sprint 1 / 2 / 3**
 
+**Semester 1: **
+
 [Sprint 1 Log](https://docs.google.com/document/d/18Pj8Cz71sMkHyYpddq-2N1fdra6mG1fsT7eGDdFUZb4/edit?usp=sharing)
 
 [Sprint 2 Log](https://docs.google.com/document/d/1eRztteMRHhI5t-lQzdNbBwyRbJmI9Fouzx3mn9LHJTM/edit?usp=sharing)
@@ -65,6 +67,11 @@ https://www.investopedia.com/terms/c/chatbot.asp
 [Sprint 3 Log](https://docs.google.com/document/d/1ZHkl3XaxaXKp-tmCJwWxr66GSD9dhGXpeLYhDRQzSqo/edit?usp=sharing)
 
 [Sprint 4 Log](https://drive.google.com/file/d/1T9tNwctjGnYhtOEJIWFmZjqLNaCJqSkb/view?usp=sharing)
+
+Semester 2: 
+
+[Spring 1 Log](https://drive.google.com/open?id=1fgbo0Fj5WRyP9Culpm6D65oImjwJL-xq)
+
 ***
 
 ## **DEMO & RETROSPECTIVES**
