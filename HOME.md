@@ -63,9 +63,9 @@ https://www.investopedia.com/terms/c/chatbot.asp
 
 ***
 
-## **Sprint 1 / 2 / 3**
+## **Sprints**
 
-**Semester 1: **
+Semester 1: 
 
 [Sprint 1 Log](https://docs.google.com/document/d/18Pj8Cz71sMkHyYpddq-2N1fdra6mG1fsT7eGDdFUZb4/edit?usp=sharing)
 
