@@ -63,7 +63,7 @@ https://www.investopedia.com/terms/c/chatbot.asp
 
 ***
 
-## **Sprints**
+## **SPRINTS**
 
 Semester 1: 
 
