@@ -111,6 +111,8 @@ Semester 2:
 
 [Deliverable 1](https://drive.google.com/open?id=1tuKOlmcKOIPSlb1A_q0NFNhN354Tu69U)
 
+[Deliverable 2](https://drive.google.com/open?id=1piJ8YqhuIDnEnHq4Y5G0H1rl7VrcmYRQ)
+
 ***
 
 ## **POSTER**
@@ -124,6 +126,7 @@ Semester 2:
 ## **TOOLS**
 * Python, HTML, CSS, and Javascript Languages
 * Google Colaboratory 
+* Google Firebase
 * Tensorflow Library
 * Anaconda Navigator
 * Jupyter Notebook
