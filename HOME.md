@@ -79,7 +79,7 @@ Semester 2:
 
 [Spring 1 Log](https://drive.google.com/open?id=1KcAdfWpHwnR92i8xpvUkPyQ8Wl8Q3z7C)
 
-[Spring 2 Log](https://drive.google.com/open?id=1UfVvldkpOigG47iDAcB6OUwJBXMsw1Vq)
+[Spring 2 Log](https://drive.google.com/open?id=1Be3XSilBXBd5QIpb0CwCBEQpeS2LylDE)
 
 ***
 
@@ -111,7 +111,7 @@ Semester 2:
 
 [Deliverable 1](https://drive.google.com/open?id=1tuKOlmcKOIPSlb1A_q0NFNhN354Tu69U)
 
-[Deliverable 2](https://drive.google.com/open?id=1piJ8YqhuIDnEnHq4Y5G0H1rl7VrcmYRQ)
+[Deliverable 2](https://drive.google.com/open?id=1UfVvldkpOigG47iDAcB6OUwJBXMsw1Vq)
 
 ***
 
