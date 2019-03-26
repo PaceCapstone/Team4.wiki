@@ -79,7 +79,7 @@ Semester 2:
 
 [Spring 1 Log](https://drive.google.com/open?id=1KcAdfWpHwnR92i8xpvUkPyQ8Wl8Q3z7C)
 
-[Spring 2 Log](https://drive.google.com/open?id=1Be3XSilBXBd5QIpb0CwCBEQpeS2LylDE)
+[Spring 2 Log](https://drive.google.com/open?id=1UfVvldkpOigG47iDAcB6OUwJBXMsw1Vq)
 
 ***
 
