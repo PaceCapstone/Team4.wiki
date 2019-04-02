@@ -15,7 +15,7 @@ Keith Inacio, Scrum Master
 Mithil Oswal, Development Team
 (mo69985n@pace.edu)
 
-Professor Henry Wong, Pace University 
+Henry Wong, Agile Coach
 
 Gaurav Pandey, Development Team
 (gpandey@pace.edu)
