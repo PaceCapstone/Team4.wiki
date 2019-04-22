@@ -86,7 +86,7 @@ Semester 2:
 ***
 
 ## **DEMO & RETROSPECTIVES**
-[DEMO](https://drive.google.com/open?id=1P-7r2KLlHMrGl3nAWneAhyF-GVTYZMmk)
+[DELIVERABLE 3 DEMO (Prototype)](https://drive.google.com/open?id=1P-7r2KLlHMrGl3nAWneAhyF-GVTYZMmk)
 ***
 
 ## **CODE**
