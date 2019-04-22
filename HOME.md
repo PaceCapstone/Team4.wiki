@@ -93,6 +93,8 @@ Semester 2:
 ***
 
 ## **DEMONSTRATION**
+
+[DEMO](https://drive.google.com/open?id=1P-7r2KLlHMrGl3nAWneAhyF-GVTYZMmk)
 ***
 
 ## **PRESENTATION**
@@ -112,6 +114,7 @@ Semester 2:
 [Deliverable 1](https://drive.google.com/open?id=1tuKOlmcKOIPSlb1A_q0NFNhN354Tu69U)
 
 [Deliverable 2](https://drive.google.com/open?id=1_psSBpzYKhkO0R8Wd8M4nJfBNvpfUOZI)
+[Deliverable 3](https://drive.google.com/open?id=1S7oBVMozY2UnDHzOiEg6bjdRH7HlR9VV)
 
 ***
 
