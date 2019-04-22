@@ -50,7 +50,7 @@ https://www.investopedia.com/terms/c/chatbot.asp
 ***
 
 ## **PRODUCT BACKLOG**
-[Product Backlog](https://docs.google.com/document/d/1x1MgEzerBG6X6n5-VG-aASBy7JSZ5RFmiIBHJPD-7-U/edit)
+[Product Backlog](https://drive.google.com/open?id=1huwkZKVDZ8Eu3LcfwJUAgG5MrAv1VbmP)
 ***
 
 ## **ARCHITECTURE AND DESIGN**
@@ -81,9 +81,12 @@ Semester 2:
 
 [Spring 2 Log](https://drive.google.com/open?id=1Be3XSilBXBd5QIpb0CwCBEQpeS2LylDE)
 
+[Spring 3 Log](https://drive.google.com/open?id=1GpCvq2rlMshF3E-2x-nMllXSAuvIiBtt)
+
 ***
 
 ## **DEMO & RETROSPECTIVES**
+[DEMO](https://drive.google.com/open?id=1P-7r2KLlHMrGl3nAWneAhyF-GVTYZMmk)
 ***
 
 ## **CODE**
@@ -93,8 +96,6 @@ Semester 2:
 ***
 
 ## **DEMONSTRATION**
-
-[DEMO](https://drive.google.com/open?id=1P-7r2KLlHMrGl3nAWneAhyF-GVTYZMmk)
 ***
 
 ## **PRESENTATION**
@@ -114,6 +115,7 @@ Semester 2:
 [Deliverable 1](https://drive.google.com/open?id=1tuKOlmcKOIPSlb1A_q0NFNhN354Tu69U)
 
 [Deliverable 2](https://drive.google.com/open?id=1_psSBpzYKhkO0R8Wd8M4nJfBNvpfUOZI)
+
 [Deliverable 3](https://drive.google.com/open?id=1S7oBVMozY2UnDHzOiEg6bjdRH7HlR9VV)
 
 ***
@@ -124,11 +126,12 @@ Semester 2:
 ## **COMMUNICATIONS**
 ***
 * Slack Messenger Application
-* Weekly Sunday Meetings
+* Weekly Meetings
 
 ## **TOOLS**
 * Python, HTML, CSS, and Javascript Languages
 * Google Colaboratory 
+* IBM Watson
 * Google Firebase
 * Tensorflow Library
 * Anaconda Navigator
