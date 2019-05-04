@@ -30,9 +30,7 @@ Bhavik Patel, Development Team
 
 ## **APP DESCRIPTION**
 
-The Chatbot Model will cater to travel booking enterprise and industry requirements to improve or completely replace aspects of human resource and website performance. The Chatbot Model will address the disadvantages associated with human resources and particular website services within enterprise and industry. 
-
-Investopedia.com:
+The chatbot application and model will cater to travel enterprise and customer flight booking requirements to improve or completely replace aspects of human resource and website performance. The chatbot will address and improve upon the disadvantages associated with human resources and particular website services within the travel industry. 
 
 “A chatbot is an artificial intelligence (AI) program that simulates interactive human conversation by using key pre-calculated user phrases and auditory or text-based signals.” (https://www.techopedia.com)
 
@@ -49,7 +47,7 @@ Investopedia.com:
 [Semester 2 Calendar](https://drive.google.com/open?id=1A1RBoikO2NfeH3yoUQRTH5s3BudvRgqO)
 ***
 
-## **PRODUCT BACKLOG**
+## **INITIAL PRODUCT BACKLOG**
 [Product Backlog](https://drive.google.com/open?id=1IIQxqt7ljHBfEP8a7b42vx5AvHslyHWx)
 ***
 
