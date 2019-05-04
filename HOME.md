@@ -75,11 +75,11 @@ Semester 1:
 
 Semester 2: 
 
-[Sprint 1 Log](https://drive.google.com/open?id=1KcAdfWpHwnR92i8xpvUkPyQ8Wl8Q3z7C)
+[Sprint 1 Log](https://drive.google.com/open?id=1muqxOBE4318bE-3xu3KJhUw0XPZQt0V0)
 
-[Sprint 2 Log](https://drive.google.com/open?id=1Be3XSilBXBd5QIpb0CwCBEQpeS2LylDE)
+[Sprint 2 Log](https://drive.google.com/open?id=1_FopHVVZCy4zxFu4UHjtNEbo8bJ3_5-z)
 
-[Sprint 3 Log](https://drive.google.com/open?id=1GpCvq2rlMshF3E-2x-nMllXSAuvIiBtt)
+[Sprint 3 Log](https://drive.google.com/open?id=16hU2_iRgerzsEs-8O7szqatMie3eIyOU)
 
 ***
 
