@@ -88,7 +88,7 @@ Semester 2:
 Semester 2:
 [Sprint 1 Burndown Chart](https://drive.google.com/open?id=1CpybSHsAhTYMNZhsHwibPJ_tCbY9Ykoi)
 
-[Sprint 2 Burndown Chart](https://drive.google.com/open?id=1A6f7LNaCO__lCUZ_Io62HtsF2Dm2Iclo)
+[Sprint 2 Burndown Chart](https://drive.google.com/open?id=1arXiRxekOQ74t4dYGUQNFNYSSChu_XLO)
 
 [Sprint 3 Burndown Chart](https://drive.google.com/open?id=1pbx3Q2Mfc8UGvytlpVKwVTlgHJZmAY9y)
 
