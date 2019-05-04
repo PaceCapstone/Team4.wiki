@@ -90,6 +90,7 @@ Semester 2:
 ***
 
 ## **CODE**
+[Travelbot Github Repository](https://github.com/PaceCapstone/Team4)
 ***
 
 ## **PROCESS DESCRIPTION**
