@@ -96,9 +96,6 @@ Semester 2:
 ## **PROCESS DESCRIPTION**
 ***
 
-## **DEMONSTRATION**
-***
-
 ## **PRESENTATION**
 
 Semester 1: 
