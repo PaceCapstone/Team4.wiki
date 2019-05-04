@@ -121,6 +121,7 @@ Semester 2:
 ***
 
 ## **POSTER**
+![photo]<img width="646" alt="Poster" src="https://user-images.githubusercontent.com/39241191/57185089-16022d00-6e93-11e9-8c80-a51cd36d33d4.png">
 ***
 
 ## **COMMUNICATIONS**
