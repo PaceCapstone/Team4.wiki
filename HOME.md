@@ -30,7 +30,7 @@ Bhavik Patel, Development Team
 
 ## **APP DESCRIPTION**
 
-The chatbot application and model will cater to travel enterprise and customer flight booking requirements to improve or completely replace aspects of human resource and website performance. The chatbot will address and improve upon the disadvantages associated with human resources and particular website services within the travel industry. 
+The chatbot application and model will cater to travel enterprise and customer flight booking requirements to improve or completely replace aspects of human resource and website performance. The chatbot will address and improve upon the disadvantages associated with human resources and particular website services within the travel industry. The computer science framework of this application consists of machine learning, artificial intelligence, model training and testing, and natural language processing. 
 
 “A chatbot is an artificial intelligence (AI) program that simulates interactive human conversation by using key pre-calculated user phrases and auditory or text-based signals.” (https://www.techopedia.com)
 
