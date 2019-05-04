@@ -86,6 +86,7 @@ Semester 2:
 ***
 
 ## **DEMO & RETROSPECTIVES**
+[Semester 1 Static Minimum Viable Product Demo](https://drive.google.com/open?id=1TX5fZD-rDzV19PfQ2dznZwkOXyhs3Uci)
 [DELIVERABLE 3 DEMO (Prototype)](https://drive.google.com/open?id=1P-7r2KLlHMrGl3nAWneAhyF-GVTYZMmk)
 ***
 
