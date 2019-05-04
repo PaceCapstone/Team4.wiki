@@ -116,7 +116,7 @@ Semester 2:
 
 [Deliverable 2](https://drive.google.com/open?id=1_psSBpzYKhkO0R8Wd8M4nJfBNvpfUOZI)
 
-[Deliverable 3](https://drive.google.com/open?id=1S7oBVMozY2UnDHzOiEg6bjdRH7HlR9VV)
+[Deliverable 3](https://drive.google.com/open?id=1Ge19hcsgNZ3syFiOSuS8gZNKNUiQpQEH)
 
 ***
 
@@ -126,17 +126,17 @@ Semester 2:
 ***
 
 ## **COMMUNICATIONS**
-***
 * Slack Messenger Application
 * Weekly Meetings
+***
 
 ## **TOOLS**
 * Python, HTML, CSS, and Javascript Languages
-* Google Colaboratory 
 * IBM Watson
+* Google Colaboratory 
 * Google Firebase
 * Tensorflow Library
 * Anaconda Navigator
-* Jupyter Notebook
-* Spyder Development Environment
+* Kaggle and Maluuba Travel Dialogue Datasets
+* PayPal API
 * Git/Github
