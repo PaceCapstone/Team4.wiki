@@ -30,13 +30,11 @@ Bhavik Patel, Development Team
 
 ## **APP DESCRIPTION**
 
-The Chatbot Model will cater to specific enterprise and industry requirements to improve or completely replace aspects of human resource and website performance. The Chatbot Model will address the disadvantages associated with human resources and particular website services within enterprise and industry. 
+The Chatbot Model will cater to travel booking enterprise and industry requirements to improve or completely replace aspects of human resource and website performance. The Chatbot Model will address the disadvantages associated with human resources and particular website services within enterprise and industry. 
 
 Investopedia.com:
 
-“A chatbot is a computer program that simulates human conversation through voice commands or text chats or both. Chatbot, short for chatterbot, is an Artificial Intelligence (AI) feature that can be embedded and used through any major messaging applications.”
-
-https://www.investopedia.com/terms/c/chatbot.asp
+“A chatbot is an artificial intelligence (AI) program that simulates interactive human conversation by using key pre-calculated user phrases and auditory or text-based signals.” (https://www.techopedia.com)
 
 
 ***
@@ -87,6 +85,7 @@ Semester 2:
 
 ## **DEMO & RETROSPECTIVES**
 [Semester 1 Static Minimum Viable Product Demo](https://drive.google.com/open?id=1TX5fZD-rDzV19PfQ2dznZwkOXyhs3Uci)
+
 [DELIVERABLE 3 DEMO (Prototype)](https://drive.google.com/open?id=1P-7r2KLlHMrGl3nAWneAhyF-GVTYZMmk)
 ***
 
