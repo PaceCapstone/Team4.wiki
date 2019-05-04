@@ -44,7 +44,7 @@ Investopedia.com:
 ***
 
 ## **CALENDAR**
-[Calendar](https://docs.google.com/spreadsheets/d/197kT3Kj4iyHPOZyEoqv1yAR_Rhyu_1SJtS7NJxdyB5E/edit#gid=1824077060)
+[Semester 1 Calendar](https://docs.google.com/spreadsheets/d/197kT3Kj4iyHPOZyEoqv1yAR_Rhyu_1SJtS7NJxdyB5E/edit#gid=1824077060)
 ***
 
 ## **PRODUCT BACKLOG**
