@@ -1,4 +1,7 @@
-## **TRAVELBOT - PACE UNIVERSITY CAPSTONE PROJECT**
+## **TRAVELBOT**
+2019 CAPSTONE PROJECT
+PACE UNIVERSITY GRADUATE PROGRAM
+Seidenberg School Of Computer Science and Information Systems
 ***
 
 ## **TEAM 4**
