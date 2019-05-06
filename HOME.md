@@ -76,22 +76,23 @@ Maluuba.com and Kaggle.com - Travel Industry Dialogue Datasets
 Database and Web Hosting: Google Firebase 
 
 API: PayPal Sandbox API
+***
 
 ## **ARCHITECTURE AND DESIGN**
 
-Chatbot Model:
+**Chatbot Model**:
 * Sequence to Sequence Model
 * Long-Short-Term Memory and Recurrent Neural Networks
 * Natural Language Processing 
 
-Front End: 
+**Front End**: 
 * Google Firebase Web Hosting
 * Login Page
 * Registration Page
 * User Interface and Chatbot TextBox
 * PayPal Payment Page Button Link
 
-Backend: 
+**Back End**: 
 * Google Firebase Real-Time Database
 
 ![Encoder-Decoder Design](https://user-images.githubusercontent.com/39241191/53687418-6b3e8880-3d02-11e9-8d2f-52da82a1daf3.jpeg)
