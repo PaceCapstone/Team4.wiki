@@ -53,7 +53,7 @@ The chatbot application and model caters to travel enterprise and customer fligh
 
 ## **TECHNOLOGY TOOLS AND PROJECT MANAGEMENT**
 
-* Project Management Implementations: 
+**Project Management Implementations**: 
 * Agile Methodologies
 * Scrum Framework
 
@@ -66,7 +66,7 @@ The chatbot application and model caters to travel enterprise and customer fligh
 * CSS
 * JavaScript
 
-* **Machine Learning Tools**: 
+**Machine Learning Tools**: 
 * Google Colaboratory and GPU Resources
 * IBM Watson AI Developer Tools
 * Anaconda
