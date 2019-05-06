@@ -94,6 +94,7 @@ API: PayPal Sandbox API
 
 **Back End**: 
 * Google Firebase Real-Time Database
+***
 
 ![Encoder-Decoder Design](https://user-images.githubusercontent.com/39241191/53687418-6b3e8880-3d02-11e9-8d2f-52da82a1daf3.jpeg)
 
