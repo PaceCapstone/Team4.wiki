@@ -53,34 +53,36 @@ The chatbot application and model caters to travel enterprise and customer fligh
 
 ## **TECHNOLOGY TOOLS AND PROJECT MANAGEMENT**
 
-Project Management Implementations: 
+* Project Management Implementations: 
 * Agile Methodologies
 * Scrum Framework
 
-Source Code Management: Github
+**Source Code Management**: Github
 
-Programming Languages: 
+**Programming Languages**: 
 * Python
 * Tensorflow
 * HTML
 * CSS
 * JavaScript
 
-Machine Learning Tools: 
+* **Machine Learning Tools**: 
 * Google Colaboratory and GPU Resources
 * IBM Watson AI Developer Tools
 * Anaconda
 
-Maluuba.com and Kaggle.com - Travel Industry Dialogue Datasets
+**Maluuba.com and Kaggle.com** - Travel Industry Dialogue Datasets
 
-Database and Web Hosting: Google Firebase 
+**Database and Web Hosting**: Google Firebase 
 
-API: PayPal Sandbox API
+**API**: PayPal Sandbox API
 ***
 
 ## **ARCHITECTURE AND DESIGN**
 
 **Chatbot Model**:
+* Machine Learning
+* Artificial Intelligence
 * Sequence to Sequence Model
 * Long-Short-Term Memory and Recurrent Neural Networks
 * Natural Language Processing 
