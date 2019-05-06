@@ -87,10 +87,10 @@ API: PayPal Sandbox API
 
 **Front End**: 
 * Google Firebase Web Hosting
-* Login Page
-* Registration Page
-* User Interface and Chatbot TextBox
-* PayPal Payment Page Button Link
+* User Login Page
+* User Registration Page
+* User Interface and Chatbot Text Window
+* PayPal API Payment Page Link
 
 **Back End**: 
 * Google Firebase Real-Time Database
