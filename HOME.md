@@ -51,11 +51,13 @@ The chatbot application and model caters to travel enterprise and customer fligh
 [Product Backlog](https://drive.google.com/open?id=1IIQxqt7ljHBfEP8a7b42vx5AvHslyHWx)
 ***
 
-## **ARCHITECTURE AND DESIGN**
+## **TECHNOLOGIES AND PROJECT MANAGEMENT**
 
 Project Management Implementations: 
 * Agile Methodologies
 * Scrum Framework
+
+Source Code Management: Github
 
 Programming Languages: 
 * Python
@@ -64,18 +66,33 @@ Programming Languages:
 * CSS
 * JavaScript
 
-Machine Learning: 
+Machine Learning Tools: 
 * Google Colaboratory and GPU Resources
 * IBM Watson AI Developer Tools
 * Anaconda
 
 Maluuba.com and Kaggle.com - Travel Industry Dialogue Datasets
 
-Database/Hosting: Google Firebase 
+Database and Web Hosting: Google Firebase 
 
 API: PayPal Sandbox API
 
-Source Code Management: Maluuba.com and Kaggle.com 
+## **ARCHITECTURE AND DESIGN**
+
+Chatbot Model:
+* Sequence to Sequence Model
+* Long-Short-Term Memory and Recurrent Neural Networks
+* Natural Language Processing 
+
+Front End: 
+* Google Firebase Web Hosting
+* Login Page
+* Registration Page
+* User Interface and Chatbot TextBox
+* PayPal Payment Page Button Link
+
+Backend: 
+* Google Firebase Real-Time Database
 
 ![Encoder-Decoder Design](https://user-images.githubusercontent.com/39241191/53687418-6b3e8880-3d02-11e9-8d2f-52da82a1daf3.jpeg)
 
