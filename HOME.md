@@ -51,7 +51,7 @@ The chatbot application and model caters to travel enterprise and customer fligh
 [Product Backlog](https://drive.google.com/open?id=1IIQxqt7ljHBfEP8a7b42vx5AvHslyHWx)
 ***
 
-## **TECHNOLOGIES AND PROJECT MANAGEMENT**
+## **TECHNOLOGY TOOLS AND PROJECT MANAGEMENT**
 
 Project Management Implementations: 
 * Agile Methodologies
@@ -180,14 +180,3 @@ Semester 2:
 * Weekly Meetings
 ***
 
-## **TOOLS**
-* Python, HTML, CSS, and Javascript Languages
-* IBM Watson
-* Google Colaboratory 
-* Google Firebase
-* Tensorflow Library
-* Anaconda Navigator
-* Kaggle and Maluuba Travel Dialogue Datasets
-* PayPal API
-* Git/Github
-* Microsoft PowerPoint
