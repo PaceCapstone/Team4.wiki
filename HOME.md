@@ -99,6 +99,8 @@ API: PayPal Sandbox API
 
 ![Long Short-Term Memory Network Architecture](https://user-images.githubusercontent.com/39241191/53687382-fb300280-3d01-11e9-988c-dd5b5d8801f3.jpeg)
 
+![Google Firebase](https://user-images.githubusercontent.com/39241191/57224032-10613000-6fd6-11e9-994e-e55bea727e03.png)
+
 ***
 
 ## **SPRINTS**
