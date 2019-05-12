@@ -130,7 +130,7 @@ Semester 2:
 
 [Sprint 3 Log](https://drive.google.com/open?id=16hU2_iRgerzsEs-8O7szqatMie3eIyOU)
 
-[Spring 4 Log] (https://drive.google.com/open?id=1cUeb8UUMHpZ0zEUlCYVsT_4-FdRV1kiP)
+[Sprint 4 Log](https://drive.google.com/open?id=1cUeb8UUMHpZ0zEUlCYVsT_4-FdRV1kiP)
 
 ***
 
