@@ -186,7 +186,8 @@ Semester 2:
 ***
 
 ## **POSTER**
-<img width="743" alt="poster" src="https://user-images.githubusercontent.com/39241191/57185122-bc4e3280-6e93-11e9-9922-97eaebff28f7.png">
+<img width="741" alt="Screen Shot 2019-05-14 at 4 14 39 PM" src="https://user-images.githubusercontent.com/39241191/57729316-e3f78480-7663-11e9-833c-e83c053c4a8d.png">
+">
 
 ***
 
