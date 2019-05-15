@@ -151,7 +151,7 @@ Semester 2:
 ## **DEMO & RETROSPECTIVES**
 [MINIMUM VIABLE PRODUCT STATIC DEMO - SEMESTER 1](https://drive.google.com/open?id=1bGI9kpHArV9ZQdK7cAaygdnWpEjuT3bd)
 
-[DELIVERABLE 3 - SEMESTER 2 DEMO (Prototype)](https://drive.google.com/open?id=1P-7r2KLlHMrGl3nAWneAhyF-GVTYZMmk)
+[FINAL DEMO](https://drive.google.com/open?id=1P-7r2KLlHMrGl3nAWneAhyF-GVTYZMmk)
 ***
 
 ## **CODE**
